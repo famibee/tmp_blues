@@ -3,7 +3,7 @@
 	"version": "1.0.0",
 	"productName": "桜の樹の下には",
 	"description": "梶井基次郎「桜の樹の下には」をノベルゲーム化したものです。",
-	"main": "out/main/index.js",
+	"main": "out/main/index.cjs",
 	"appId": "com.fc2.blog.famibee.skynovel.tmp_blues",
 	"appBundleId": "com.fc2.blog.famibee.skynovel.tmp_blues",
 	"appCopyright": "(c)ふぁみべぇ",
@@ -15,7 +15,7 @@
 	"dependencies": {
 		"@electron-toolkit/preload": "^3.0.2",
 		"@electron-toolkit/utils": "^4.0.0",
-		"@famibee/bluesnovel": "^0.15.4",
+		"@famibee/bluesnovel": "file:../bluesnovel",
 		"about-window": "^1.15.2",
 		"humane-js": "^3.2.2",
 		"js-yaml": "^5.4.1",

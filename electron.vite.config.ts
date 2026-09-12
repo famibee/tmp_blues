@@ -33,6 +33,13 @@ export default defineConfig({
 					index: './src/main/main.ts',
 				},
 				external: A_EXTERNAL,
+				// **cjs固定**。package.json が type: module なので放っておくとESM出力になるが、
+				//	@electron-toolkit/utils（等）が `import {BrowserWindow, ...} from 'electron'`
+				//	とnamed importしており、Electron組み込みのelectronモジュールはプロパティを
+				//	遅延登録する実装のためESM↔CJS相互運用の静的解析(cjs-module-lexer)がexportを
+				//	検出できず「does not provide an export named 'BrowserWindow'」で起動時に落ちる。
+				//	main側だけcjsに固定すれば実行時のrequire('electron')になり問題を回避できる
+				output: {format: 'cjs', entryFileNames: '[name].cjs'},
 			},
 			externalizeDeps: true,
 		},

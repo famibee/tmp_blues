@@ -58,6 +58,7 @@ app.whenReady().then(async ()=> {
 	const w = guiWin = appMain.initRenderer(
 		resolve(__dirname, '../preload/preload.mjs'),
 		pkg.version,
+		pkg.homepage,
 	)
 	.on('close', ()=> app.exit());
 
