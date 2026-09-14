@@ -1,5 +1,18 @@
 # Change Log
 
+## v2.23.0
+- refactor: electron-vite を廃止し Vite + vite-plugin-electron 構成に移行
+
+tmp_esm_uc と同じ構成に揃える。electron.vite.config.ts を削除し、
+main/preload/renderer を vite.electron.config.ts の1ファイルに統合。
+main.ts は vite-plugin-electron が ESM(.js) で出力するため、
+electron-vite が自動注入していた __dirname / require を自前で用意し、
+electron-vite固有の `?url&asset` クエリimportを廃止して実パス解決に変更。
+tsconfig の include パスも新構成に合わせて調整した。
+
+あわせて、ソースで未使用だった js-yaml・node-abi 依存を削除し、
+@famibee/bluesnovel の file: 参照を通常バージョンへ復帰、
+rimraf 依存とそれに伴うスクリプトを整理した。
 ## v2.22.1
 - fix(sysmenu_draw_h): システムメニューのボタン位置ズレ・ちらつきを修正
 	sysmenu_top計算がconst.sn.lay.mes.back.y（文字レイヤの内部状態）を参照していたが、
