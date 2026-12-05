@@ -1,5 +1,8 @@
 # Change Log
 
+## v2.23.1
+- fix: 暗号化した動画が再生できるよう、CSPにmedia-src 'self' blob:を追加
+
 ## v2.23.0
 - refactor: electron-vite を廃止し Vite + vite-plugin-electron 構成に移行
 
