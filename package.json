@@ -15,19 +15,19 @@
 	"dependencies": {
 		"@electron-toolkit/preload": "^3.0.2",
 		"@electron-toolkit/utils": "^4.0.0",
-		"@famibee/bluesnovel": "^0.16.1",
+		"@famibee/bluesnovel": "^0.18.1",
 		"about-window": "^1.15.2",
 		"humane-js": "^3.2.2"
 	},
 	"devDependencies": {
-		"@electron-toolkit/eslint-config-prettier": "^3.0.0",
-		"@electron-toolkit/eslint-config-ts": "^3.1.0",
+		"@electron-toolkit/eslint-config-prettier": "^3.0.1",
+		"@electron-toolkit/eslint-config-ts": "^4.0.0",
 		"@electron-toolkit/tsconfig": "^2.0.0",
 		"@types/humane-js": "^3.2.4",
-		"electron": "^44.3.0",
+		"electron": "^45.6.1",
 		"electron-builder": "26.0.15",
-		"vite": "^8.3.0",
-		"vite-plugin-electron": "^1.1.2"
+		"vite": "^8.4.1",
+		"vite-plugin-electron": "^1.2.0"
 	},
 	"trustedDependencies": [
 		"electron"
