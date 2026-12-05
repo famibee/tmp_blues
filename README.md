@@ -41,6 +41,12 @@
 ## 拡張機能 / Extension
  - [SKYNovel - Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=famibee.skynovel)
 
+### VSCode 拡張機能をお使いの方へ（2026/10）
+
+拡張機能は **`famibee2.bluesnovel`（BlueSNovel / SKYNovel）** に名前が変わりました。
+**旧版（SKYNovel / `famibee2.skynovel2`）は先にアンインストールしてください。**
+→ [詳細](https://github.com/famibee/bluesnovel-vsce#readme)
+
 ## License ... [MIT](LICENSE)
 
 ## Famibee is ?
