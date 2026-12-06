@@ -26,3 +26,7 @@ pass.json
 /Work/
 
 *.LICENSE.txt
+
+# 非公開の記録と指示（git 管理外。公開物に書かない）
+/src/docs/CLAUDE.private.md
+/src/docs/TODO.private.md

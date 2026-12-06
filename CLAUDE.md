@@ -78,3 +78,5 @@ ss_000@@@cn.sn     ← スクリプト
 - `src/web.ts` の `new SysWeb(hPlg);` … 拡張機能がビルド時に置換する
   （ソース中にも「触らない」とコメントがある）
 - `pass.json` … 暗号化の鍵情報
+
+@src/docs/CLAUDE.private.md
