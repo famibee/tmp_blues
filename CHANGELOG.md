@@ -1,5 +1,9 @@
 # Change Log
 
+## v2.23.2
+- upd: ライブラリ更新
+	- @famibee/bluesnovel@0.19.0
+
 ## v2.23.1
 - fix: 暗号化した動画が再生できるよう、CSPにmedia-src 'self' blob:を追加
 
