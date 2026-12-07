@@ -54,7 +54,9 @@
 		"files": [
 			"build/icon/*",
 			"build/include/*",
-			"out/**/*"
+			"out/**/*",
+			"doc/icon.png",
+			"src/main/about-window.css"
 		],
 		"asar": true,
 		"mac": {
