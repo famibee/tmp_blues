@@ -1,8 +1,31 @@
 # Change Log
 
+## v2.23.4
+- upd: ライブラリ更新 (@famibee/bluesnovel@0.20.0)
+
+bluesnovel 0.20.0 で、動きが変わる点。
+- ホイールに割り当てた動作（履歴表示の上回転など）が効くようになった
+- 割り当ての無いホイールは、下回転で読み進め、上回転で読み戻り（これまでと逆）
+- アプリ版のプレイデータの書き出しは .swpd から .spd に変わる（以前の .swpd も読み込める）
+- アプリ版で開けるURLは、http・https・mailto と相対指定に限る
+- HTMLの画面内のクリックで、[event key=click] の動作を実行する
+
+読み込み中の操作、タッチやマウスの操作、しおりの保存の不具合も直っている。
+
+- docs(frames): 操作説明の履歴表示のホイール方向を上回転に修正
+
+履歴表示は [event key=upwheel] で予約しているが、
+操作説明では下回転になっていた。
+
+## v2.23.3
+- upd: ライブラリ更新 (@famibee/bluesnovel@0.19.1)
+- fix(package): パッケージ版の「このアプリについて」でアイコンが出ない件を修正
+
+build.files に doc/icon.png と src/main/about-window.css が無く、
+パッケージに含まれていなかった。
+
 ## v2.23.2
-- upd: ライブラリ更新
-	- @famibee/bluesnovel@0.19.0
+- upd: ライブラリ更新 (@famibee/bluesnovel@0.19.0)
 
 ## v2.23.1
 - fix: 暗号化した動画が再生できるよう、CSPにmedia-src 'self' blob:を追加

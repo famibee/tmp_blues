@@ -15,7 +15,7 @@
 	"dependencies": {
 		"@electron-toolkit/preload": "^3.0.2",
 		"@electron-toolkit/utils": "^4.0.0",
-		"@famibee/bluesnovel": "^0.19.0",
+		"@famibee/bluesnovel": "^0.20.0",
 		"about-window": "^1.15.2",
 		"humane-js": "^3.2.2"
 	},
