@@ -4,6 +4,8 @@
 	[event key='dom=archive:#do_loadsave' label=*do_loadsave global=true]
 	[event key='dom=archive:#do_del' label=*do_del call=true global=true]
 	[event key='dom=archive:#close' label=*exit global=true]
+	[event global=true call=true key=s label=*quick_save]	; クイックセーブ／クイックロードのキー（システムメニューのボタンと同じ処理）
+	[event global=true call=true key=l label=*quick_load]
 	[set_focus add='dom=archive:button']	; モーダルダイアログボタン
 
 [let_ml name=dicUI]
